@@ -1,0 +1,34 @@
+﻿namespace Erx.Sec.Reports.Domain.Enums
+{
+    public enum MasterFile
+    {
+        All,
+        BusinessType,
+        ChannelOfService,
+        CustomerStatus,
+        DealerCustomerStatus,
+        EducationLevel,
+        Occupation,
+        OrderStatus,
+        SuitabilityTestScore,
+        TokenType,
+        TradeType,
+        TransactionPurpose,
+        UserChannel,
+        WalletFlag,
+        WalletType,
+        CustomerType,
+        Bank,
+        BankBranch,
+        OrderType,
+        OrderTypeSubType,
+        OrderTypeActiveFrom,
+        OrderTypeActiveUntil,
+        DigitalAssetAndCurrency,
+        Country,
+        Title,
+        Location,
+        Nationality,
+        PartnerExchange
+    }
+}
